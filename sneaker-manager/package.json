@@ -1,0 +1,14 @@
+{
+  "name": "sneaker-manager",
+  "version": "1.0.0",
+  "description": "Sneaker reseller inventory management across StockX, eBay, and GOAT",
+  "scripts": {
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
